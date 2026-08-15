@@ -1,0 +1,11 @@
+[Unit]
+Description=Import Wi-Fi configuration from removable media %I
+BindsTo=dev-%i.device
+After=dev-%i.device NetworkManager.service
+Wants=NetworkManager.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/wifi-media-import.sh /dev/%I
+TimeoutStartSec=180
+

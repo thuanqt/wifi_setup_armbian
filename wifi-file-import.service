@@ -1,0 +1,13 @@
+[Unit]
+Description=Import Wi-Fi configuration from /boot/wifi.txt
+Wants=NetworkManager.service
+After=boot.mount NetworkManager.service
+RequiresMountsFor=/boot
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/wifi-file-import.sh
+
+[Install]
+WantedBy=multi-user.target
+

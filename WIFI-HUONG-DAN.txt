@@ -1,0 +1,37 @@
+CAI DAT WI-FI BANG THE NHO
+
+CO 2 CACH SU DUNG:
+
+Cach 1 - The khoi dong BOOT_EMMC:
+1. Tat thiet bi va cam the nho khoi dong vao may tinh.
+2. Tai thu muc goc cua phan vung BOOT_EMMC, tao file ten chinh xac: wifi.txt
+
+Cach 2 - The nho hoac USB ngoai:
+1. Tao wifi.txt tai thu muc goc cua the/USB.
+2. Cam the/USB vao thiet bi khi dang chay.
+3. He thong se tu mount, xu ly wifi.txt, ghi IP va tu unmount.
+
+NOI DUNG WIFI.TXT:
+3. Noi dung file gom 2 dong:
+
+TEN_WIFI
+MAT_KHAU_WIFI
+
+Dong 1: Ten Wi-Fi (SSID).
+Dong 2: Mat khau. De trong dong 2 neu la Wi-Fi mo.
+
+4. Luu file. Voi the BOOT_EMMC, cam lai vao thiet bi va khoi dong.
+5. Khi thanh cong, IP noi bo cua thiet bi se duoc ghi vao dong 3 cua wifi.txt.
+6. Xem ket qua chi tiet trong file wifi-status.txt tren phan vung BOOT_EMMC.
+
+Sau khi thanh cong, wifi.txt se co dang:
+
+TEN_WIFI
+MAT_KHAU_WIFI
+192.168.1.23
+
+Luu y: wifi.txt van chua mat khau dang ro tren phan vung BOOT_EMMC.
+
+Vi du:
+MyHomeWiFi
+matkhau123
